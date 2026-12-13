@@ -24,3 +24,6 @@ target/
 # IDE
 .idea/
 .vscode/
+
+/backend/
+/frontend/
