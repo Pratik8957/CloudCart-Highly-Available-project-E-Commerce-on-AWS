@@ -1,29 +1,15 @@
-# Terraform
+/backend/
+/frontend/
+
 **/.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-!*.tfvars.example
-crash.log
-*.backup
+**/build/
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfvars
+!**/*.tfvars.example
+**/tfplan
 
-# Node
 node_modules/
-npm-debug.log*
-
-# Environment variables
 .env
 .env.*
 !.env.example
-
-# Build files
-build/
-dist/
-target/
-
-# IDE
-.idea/
-.vscode/
-
-/backend/
-/frontend/
